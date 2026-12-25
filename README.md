@@ -1,3 +1,6 @@
+> [!NOTE]
+> **已归档（Archived）**：本项目是早期关于 Agent 前置防错的实验性探索；纯静态规则文件在真实长对话中存在局限，相关思路已全面演进并重构为新一代持久记忆插件 👉 **[奇美拉记忆 · chimera-memory](https://github.com/rumilhz/chimera-memory)**。本仓库仅作为思想前身与历史记录保留。
+
 # WrongBook · Agent 前置防错错题本
 
 [English](README.en.md) | [中文](README.md)
