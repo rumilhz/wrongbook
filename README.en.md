@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived**: This repository was an early experimental exploration of preventive agent rules. Static rule files had practical limitations in long conversations; the underlying ideas have evolved into the full persistent memory engine 👉 **[Chimera Memory](https://github.com/rumilhz/chimera-memory)**. Kept public for historical reference only.
+
 # WrongBook · The Pre-flight Mistake Book for AI Agents
 
 [English](README.en.md) | [中文](README.md)
